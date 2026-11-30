@@ -1,0 +1,13 @@
+# Merge these entries into the existing cloudflared ingress configuration.
+# Do not replace the complete configuration. Validate before restarting.
+# Ports must match the controller's `port` setting (config.example.json).
+- hostname: mesh.example.com
+  path: /measurements
+  service: http://127.0.0.1:2098
+- hostname: mesh.example.com
+  path: /quality
+  service: http://127.0.0.1:2098
+# Subscription paths are token bearing. Keep them off any access log.
+- hostname: mesh.example.com
+  path: /sub
+  service: http://127.0.0.1:2098

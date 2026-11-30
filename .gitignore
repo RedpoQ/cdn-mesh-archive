@@ -1,0 +1,4 @@
+/bin/
+*.token
+*.log
+__pycache__/

@@ -1,0 +1,19 @@
+{
+  "profile": "balanced",
+  "host": "127.0.0.1",
+  "port": 2098,
+  "data_dir": "/var/lib/cdn-mesh",
+  "templates_dir": "/etc/cdn-mesh/templates",
+  "upload_token_file": "/etc/cdn-mesh/upload.token",
+  "probe_token_file": "/etc/cdn-mesh/probe.token",
+  "admin_token_file": "/etc/cdn-mesh/admin.token",
+  "status_token_file": "/etc/cdn-mesh/status.token",
+  "subscription_tokens": {
+    "mobile-home:sj": "replace-with-random-token",
+    "mobile-home:la": "replace-with-random-token"
+  },
+  "vps_ids": ["sj", "la"],
+  "allowed_networks": ["mobile-home"],
+  "stale_after_seconds": 93600
+}
+

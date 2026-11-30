@@ -1,0 +1,11 @@
+# CDN Mesh router schedule. Generate the exact lines for your tier with:
+#   cdn-mesh router cron --config /etc/cdn-mesh/router.json
+#
+# balanced (default):
+37 */12 * * * /usr/bin/cdn-mesh router run --config /etc/cdn-mesh/router.json --log /var/log/cdn-mesh.log --max-log-mib 1
+13 */2 * * * /usr/bin/cdn-mesh router check --config /etc/cdn-mesh/router.json --log /var/log/cdn-mesh.log --max-log-mib 1
+#
+# light:  check every 4 hours     ->  13 */4 * * *
+# full:   scan every 8 hours      ->  37 */8 * * *
+# nano:   no check line; the CFST scan runs every 12 hours only.
+

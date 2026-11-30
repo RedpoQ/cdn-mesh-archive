@@ -1,0 +1,13 @@
+{
+  "profile": "balanced",
+  "network_id": "mobile-home",
+  "vps_ids": ["sj", "la"],
+  "endpoint": "https://sub.example.com/measurements",
+  "token_file": "/etc/cdn-mesh/upload.token",
+  "probe_token_file": "/etc/cdn-mesh/probe.token",
+  "validate_hosts": {
+    "sj": ["sub.example.com"],
+    "la": ["rn-la.example.com"]
+  }
+}
+
